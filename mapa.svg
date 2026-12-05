@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320">
+<path fill="#e1e3f3" d="M0 0h600v320H0z"/>
+<path fill="#cdd8c7" d="M28 34h161v93H28zM433 210h140v80H433z"/>
+<path fill="#ccd1ed" d="M231 22h167v110H231zM236 192h149v85H236zM426 34h142v100H426zM31 203h153v92H31z"/>
+<g fill="none" stroke="#fbf8ee" stroke-width="26"><path d="M-10 161h620M-10 301l620-10M208-10l-6 350M417-10l-22 350"/></g>
+<g fill="#a5bb9d"><circle cx="50" cy="54" r="8"/><circle cx="72" cy="49" r="6"/><circle cx="162" cy="103" r="10"/><circle cx="533" cy="253" r="11"/><circle cx="553" cy="237" r="8"/><circle cx="477" cy="264" r="9"/></g>
+<g font-family="system-ui,sans-serif" fill="#313b64" font-size="16"><text x="46" y="86">Plaza del Mirador</text><text x="39" y="167">Calle de las Nubes</text><text x="41" y="302">Paseo de la Brisa</text></g>
+<path d="M350 148c-5-9-24-27-24-44a24 24 0 0 1 48 0c0 17-19 35-24 44Z" fill="#243b80"/><circle cx="350" cy="104" r="8" fill="#f8f5ed"/>
+<rect x="272" y="181" width="156" height="37" rx="9" fill="#243b80"/><text x="350" y="205" font-family="system-ui,sans-serif" font-weight="700" font-size="16" fill="white" text-anchor="middle">Café Nubecilla</text>
+<path d="m546 65 9-21 9 21-9-5Z" fill="#243b80"/><text x="555" y="38" text-anchor="middle" fill="#243b80" font-family="system-ui,sans-serif" font-size="14">N</text>
+</svg>

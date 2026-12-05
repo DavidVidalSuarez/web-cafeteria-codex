@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f8f5ed"><title>Café Nubecilla · Café de barrio</title><link rel="icon" href="taza.svg"><link rel="stylesheet" href="estilo.css"><script defer src="datos.js"></script><script defer src="web.js"></script></head>
+<body>
+<header class="wrap top">
+  <a class="brand" href="#inicio"><img src="taza.svg" width="36" height="36" alt="">Café Nubecilla</a>
+  <nav aria-label="Principal"><a href="#carta">Carta</a><a href="#horario">Horario</a><a href="#ubicacion">Dónde estamos</a></nav>
+  <a class="top-book" href="#reserva">Reservar <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></a>
+</header>
+<main id="inicio">
+  <section class="wrap hero" aria-labelledby="titulo">
+    <div class="hero-copy"><p class="eyebrow"><span aria-hidden="true">✦</span> CAFÉ DE BARRIO</p><h1 id="titulo">Café<br><em>Nubecilla</em></h1><p class="intro">Buen café, mañanas sin prisa.</p><a class="button" href="#reserva">Reserva tu mesa <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></a></div>
+    <div class="hero-art"><img src="taza.svg" alt="" width="580" height="420" fetchpriority="high"></div>
+  </section>
+  <section class="wrap section" id="carta" aria-labelledby="titulo-carta">
+    <div class="section-head"><h2 id="titulo-carta">La carta</h2></div>
+    <div class="menu-grid" id="menu"></div>
+  </section>
+  <div class="visit-bg"><div class="wrap visit">
+    <section id="horario"><h2>Horario</h2><p id="estado" class="status"></p><dl id="horas" class="hours"></dl><p class="small">Hora peninsular española.</p></section>
+    <section id="ubicacion"><h2>Dónde estamos</h2><p>Calle de las Nubes, 14 · Barrio del Mirador</p><img class="map" src="mapa.svg" width="600" height="320" alt="Mapa ilustrado. Café Nubecilla está en la calle de las Nubes, al este de la plaza del Mirador y al norte del paseo de la Brisa."><p class="small">Dirección inventada y mapa ilustrativo.</p></section>
+  </div></div>
+  <section class="wrap booking section" id="reserva">
+    <div><h2>Reserva tu mesa</h2><p>Prepara tu mensaje y envíalo por WhatsApp. La reserva queda pendiente de confirmación por la cafetería.</p></div>
+    <form id="reserva-form">
+      <label>Nombre<input name="nombre" autocomplete="name" maxlength="80" required></label>
+      <label>Teléfono<input name="telefono" type="tel" autocomplete="tel" maxlength="24"  required></label>
+      <label>Día<input name="dia" type="date" required></label>
+      <label>Hora<select name="hora" required disabled><option value="">Elige primero un día</option></select></label>
+      <label>Número de personas<input name="personas" type="number" min="1" step="1" value="2" required></label>
+      <p class="small form-note" id="reserva-nota" aria-live="polite"></p>
+      <button class="button" type="submit">Abrir WhatsApp <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></button>
+    </form>
+  </section>
+</main>
+<footer><div class="wrap footer"><a class="brand" href="#inicio">Café Nubecilla</a><p>Cafetería ficticia creada para un vídeo.</p></div></footer>
+</body></html>

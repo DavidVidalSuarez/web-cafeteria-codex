@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Editar · Café Nubecilla</title><link rel="icon" href="taza.svg"><link rel="stylesheet" href="estilo.css"><script defer src="datos.js"></script><script defer src="editar.js"></script></head>
+<body><main class="wrap editor"><p><a href="index.html">← Volver a la web</a></p><h1 style="font-size:clamp(2.6rem, 8vw, 4rem); line-height:1">Editar Café Nubecilla</h1>
+<p>Cambia los campos y descarga el nuevo <strong>datos.js</strong>. Sustituye el archivo del mismo nombre en la carpeta de la web. Si la web está en GitHub Pages, sube el archivo a GitHub para publicar los cambios.</p>
+<form id="editor">
+<fieldset><legend>WhatsApp</legend><label>Número con prefijo de país, sin espacios<input name="whatsapp" inputmode="numeric" pattern="[1-9][0-9]{7,14}" required></label><p class="small">Para un número español, escribe 34 seguido de los nueve dígitos. Ejemplo 34600000000.</p></fieldset>
+<fieldset id="editar-horario"><legend>Horario</legend><p class="small">Indica apertura y cierre para cada día. Marca «Cerrado» cuando no se abra.</p></fieldset>
+<div id="editar-carta"></div>
+<button class="button" type="submit">Descargar datos.js</button>
+<p id="editor-estado" class="small" role="status"></p>
+</form></main></body></html>
