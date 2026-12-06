@@ -66,6 +66,14 @@ function actualizarEstado() {
 const formulario = document.querySelector("#reserva-form");
 const { nombre, telefono, dia, hora, personas } = formulario.elements;
 const nota = document.querySelector("#reserva-nota");
+document.querySelector("#llamar-reservas").href = "tel:+" + whatsapp;
+
+function validarPersonas() {
+  const mensaje = personas.validity.rangeOverflow
+    ? document.querySelector("#reserva-grupos").textContent
+    : "";
+  personas.setCustomValidity(mensaje);
+}
 
 function actualizarHoras() {
   const ahora = ahoraMadrid();
@@ -89,6 +97,8 @@ function actualizarHoras() {
 dia.addEventListener("change", actualizarHoras);
 nombre.addEventListener("input", () => nombre.setCustomValidity(""));
 telefono.addEventListener("input", () => telefono.setCustomValidity(""));
+personas.addEventListener("input", validarPersonas);
+personas.addEventListener("invalid", validarPersonas);
 formulario.addEventListener("submit", (evento) => {
   evento.preventDefault();
   actualizarHoras();

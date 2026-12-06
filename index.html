@@ -27,7 +27,8 @@
       <label>Teléfono<input name="telefono" type="tel" autocomplete="tel" maxlength="24"  required></label>
       <label>Día<input name="dia" type="date" required></label>
       <label>Hora<select name="hora" required disabled><option value="">Elige primero un día</option></select></label>
-      <label>Número de personas<input name="personas" type="number" min="1" step="1" value="2" required></label>
+      <label>Número de personas<input name="personas" type="number" min="1" max="10" step="1" value="2" aria-describedby="reserva-grupos" required></label>
+      <p class="small form-note" id="reserva-grupos">Para grupos de más de 10 personas, <a id="llamar-reservas">llama por teléfono</a>.</p>
       <p class="small form-note" id="reserva-nota" aria-live="polite"></p>
       <button class="button" type="submit">Abrir WhatsApp <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></button>
     </form>
