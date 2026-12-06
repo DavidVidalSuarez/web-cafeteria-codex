@@ -1,5 +1,6 @@
 * { box-sizing: border-box; }
 :root { color-scheme: light; --paper:#f8f5ed; --ink:#272735; --blue:#243b80; --lav:#dce1fa; --rule:#dbd6cd; --serif: Georgia, serif; }
+[hidden] { display:none !important; }
 body { margin:0; background:var(--paper); color:var(--ink); font: 1rem/1.55 system-ui, sans-serif; }
 a { color:inherit; }
 a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline:3px solid #5366ad; outline-offset:3px; }
@@ -50,11 +51,12 @@ dd { margin:0; text-align:right; }
 .map { width:100%; height:auto; display:block; border-radius:10px; }
 .booking p { max-width:32ch; }
 form { display:grid; grid-template-columns:1fr 1fr; gap:15px; }
+#reserva-campos { display:grid; grid-template-columns:inherit; grid-column:1/-1; gap:inherit; min-width:0; margin:0; padding:0; border:0; }
 label { display:grid; gap:5px; font-size:.92rem; font-weight:650; }
-input,select { width:100%; min-width:0; min-height:46px; background:#fffdf7; color:var(--ink); border:1px solid #aaa6b5; border-radius:7px; padding:8px 11px; font:inherit; font-size:1rem; }
+input,select { width:100%; min-width:0; min-height:46px; background:#fffdf7; color:var(--ink); border:1px solid #79758a; border-radius:7px; padding:8px 11px; font:inherit; font-size:1rem; }
 form .button { grid-column:1/-1; justify-self:start; }
 .form-note { grid-column:1/-1; margin:0; }
-.form-note:empty { display:none; }
+#reserva-nota:empty { position:absolute; }
 footer { background:var(--blue); color:#fff; }
 .footer { display:flex; justify-content:space-between; align-items:center; gap:14px; padding-block:23px; }
 .footer a { color:inherit; }

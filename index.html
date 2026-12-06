@@ -14,23 +14,27 @@
   </section>
   <section class="wrap section" id="carta" aria-labelledby="titulo-carta">
     <div class="section-head"><h2 id="titulo-carta">La carta</h2></div>
+    <p id="carta-aviso">La carta no está disponible. Recarga la página para volver a intentarlo.</p>
     <div class="menu-grid" id="menu"></div>
   </section>
   <div class="visit-bg"><div class="wrap visit">
-    <section id="horario"><h2>Horario</h2><p id="estado" class="status"></p><dl id="horas" class="hours"></dl><p class="small">Hora peninsular española.</p></section>
+    <section id="horario"><h2>Horario</h2><p id="horario-aviso">El horario no está disponible. Recarga la página para volver a intentarlo.</p><p id="estado" class="status" hidden></p><dl id="horas" class="hours"></dl><p class="small">Hora peninsular española.</p></section>
     <section id="ubicacion"><h2>Dónde estamos</h2><p>Calle de las Nubes, 14 · Barrio del Mirador</p><img class="map" src="mapa.svg" width="600" height="320" alt="Mapa ilustrado. Café Nubecilla está en la calle de las Nubes, al este de la plaza del Mirador y al norte del paseo de la Brisa."><p class="small">Dirección inventada y mapa ilustrativo.</p></section>
   </div></div>
   <section class="wrap booking section" id="reserva">
     <div><h2>Reserva tu mesa</h2><p>Prepara tu mensaje y envíalo por WhatsApp. La reserva queda pendiente de confirmación por la cafetería.</p></div>
-    <form id="reserva-form">
-      <label>Nombre<input name="nombre" autocomplete="name" maxlength="80" required></label>
-      <label>Teléfono<input name="telefono" type="tel" autocomplete="tel" maxlength="24"  required></label>
-      <label>Día<input name="dia" type="date" required></label>
-      <label>Hora<select name="hora" required disabled><option value="">Elige primero un día</option></select></label>
-      <label>Número de personas<input name="personas" type="number" min="1" max="10" step="1" value="2" aria-describedby="reserva-grupos" required></label>
-      <p class="small form-note" id="reserva-grupos">Para grupos de más de 10 personas, <a id="llamar-reservas">llama por teléfono</a>.</p>
-      <p class="small form-note" id="reserva-nota" aria-live="polite"></p>
-      <button class="button" type="submit">Abrir WhatsApp <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></button>
+    <form id="reserva-form" method="post">
+      <p class="small form-note" id="reserva-aviso">El formulario no está disponible. Recarga la página para volver a intentarlo.</p>
+      <fieldset id="reserva-campos" aria-label="Datos de la reserva" disabled>
+        <label>Nombre<input name="nombre" autocomplete="name" maxlength="80" required></label>
+        <label>Teléfono<input name="telefono" type="tel" autocomplete="tel" maxlength="24"  required></label>
+        <label>Día<input name="dia" type="date" required></label>
+        <label>Hora<select name="hora" required disabled><option value="">Elige primero un día</option></select></label>
+        <label>Número de personas<input name="personas" type="number" min="1" max="10" step="1" value="2" aria-describedby="reserva-grupos" required></label>
+        <p class="small form-note" id="reserva-grupos">Para grupos de más de 10 personas, <a id="llamar-reservas">llama por teléfono</a>.</p>
+        <p class="small form-note" id="reserva-nota" role="status"></p>
+        <button class="button" type="submit">Abrir WhatsApp <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></button>
+      </fieldset>
     </form>
   </section>
 </main>
